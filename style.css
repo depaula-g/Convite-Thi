@@ -1,0 +1,547 @@
+
+/* ==================== CONFIGURAÇÕES GERAIS ==================== */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+::selection {
+    background-color: #D4AF37;
+    color: #121212;
+}
+
+
+/* ==================== NAVBAR ==================== */
+
+.navbar {
+    background-color: #D4AF37;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: #121212;
+}
+
+.nav-link {
+    color: #121212;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.mascote-ney {
+    width: 70px;
+    height: auto;
+}
+
+.navbar-toggler {
+    border: 1px solid #121212;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* ==================== HERO SECTION ==================== */
+
+.hero {
+    padding: 60px 0;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    color: #D4AF37;
+    animation: entradaEsquerda 1.2s ease-out;
+}
+
+.hero p {
+    line-height: 1.8;
+    animation: entradaEsquerda 1.4s ease-out;
+}
+
+.hero h2 {
+    color: #D4AF37;
+    animation: entradaEsquerda 1.2s ease-out;
+}
+
+.hero img {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 15px;
+}
+
+.hero .foto-thiago {
+    border: 3px solid #D4AF37;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+    max-width: 550px;
+    width: 63%;
+    animation: entradaDireita 1.5s ease-out;
+}
+
+.hero .gif-ney {
+    max-width: 550px;
+    width: 100%;
+    animation: entradaBaixo 1.5s ease-out;
+}
+
+
+/* ==================== INFORMAÇÕES ==================== */
+
+.informacoes {
+    padding: 70px 0;
+}
+
+.informacoes h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #D4AF37;
+    font-size: 3rem;
+}
+
+.card-festa {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 3px solid #D4AF37;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-festa .card-body {
+    padding: 25px;
+}
+
+.card-festa:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+}
+
+.card-festa h3 {
+    color: #D4AF37;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+}
+
+.card-festa a {
+    color: #D4AF37;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+    transition: 0.3s;
+}
+
+.card-festa a:hover {
+    color: #ffffff;
+}
+
+.icone-card {
+    display: block;
+    color: #D4AF37;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+
+/* ==================== CONFIRMAÇÃO ==================== */
+
+.confirmacao {
+    padding: 60px 0 90px;
+}
+
+.confirmacao h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #D4AF37;
+    font-size: 3rem;
+}
+
+.titulo-confirmacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.ney-convocacao {
+    width: 300px;
+    height: auto;
+    margin-left: -70px;
+}
+
+
+/* ==================== FORMULÁRIO ==================== */
+
+#form-presenca {
+    background-color: #1e1e1e;
+    border: 3px solid #D4AF37;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+#form-presenca .form-control,
+#form-presenca .form-select {
+    background-color: #121212;
+    color: #ffffff;
+    border: 1px solid #D4AF37;
+    padding: 12px;
+}
+
+#form-presenca .form-select {
+    padding-right: 36px;
+    color-scheme: dark;
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23D4AF37' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+#form-presenca input::placeholder {
+    color: #999999;
+}
+
+#form-presenca .form-label {
+    color: #D4AF37;
+}
+
+#form-presenca .form-control:focus,
+#form-presenca .form-select:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+
+/* ==================== VÍDEO DO ARROGANTE ==================== */
+
+#area-arrogante {
+    animation: entradaBaixo 0.5s ease-out;
+}
+
+#area-arrogante h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #D4AF37;
+    font-size: 2rem;
+}
+
+#video-arrogante {
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid #D4AF37;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+    cursor: pointer;
+}
+
+.aviso-video {
+    font-size: 0.8rem;
+    color: #bbbbbb;
+    margin-top: 10px;
+}
+
+.botao-reproduzir {
+    background-color: transparent;
+    border: 1px solid #D4AF37;
+    color: #D4AF37;
+    border-radius: 8px;
+    padding: 8px 15px;
+}
+
+
+/* ==================== BOTÕES PERSONALIZADOS ==================== */
+
+.botao-imagem {
+    background: transparent;
+    border: none;
+    padding: 0;
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.botao-imagem img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.botao-imagem:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.5));
+}
+
+.botao-imagem:active {
+    transform: scale(0.95);
+}
+
+.botao-imagem:focus-visible {
+    outline: 2px solid #D4AF37;
+    border-radius: 15px;
+}
+
+.aviso-whatsapp {
+    color: #bbbbbb;
+    font-size: 0.75rem;
+    text-align: center;
+    line-height: 1.6;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+.aviso-whatsapp i {
+    color: #25D366;
+}
+
+
+/* ==================== RODAPÉ ==================== */
+
+.rodape {
+    background-color: #0a0a0a;
+    border-top: 2px solid #D4AF37;
+    padding: 40px 0 20px;
+}
+
+.mascote-rodape {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.rodape h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #D4AF37;
+    font-size: 2.5rem;
+}
+
+.rodape p {
+    font-size: 0.9rem;
+    color: #bbbbbb;
+}
+
+.rodape .frase-rodape {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #D4AF37;
+    font-size: 1.8rem;
+}
+
+.rodape hr {
+    border-color: #D4AF37;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+.rodape .creditos {
+    font-size: 0.8rem;
+}
+
+.creditos i {
+    color: #D4AF37;
+}
+
+.rodape .direitos {
+    font-size: 0.7rem;
+    color: #888888;
+}
+
+
+/* ==================== ANIMAÇÕES ==================== */
+
+@keyframes entradaEsquerda {
+
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes entradaDireita {
+
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes entradaBaixo {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==================== RESPONSIVIDADE ==================== */
+
+
+/* Tablets */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .ney-convocacao {
+        width: 230px;
+        margin-left: -45px;
+    }
+
+    .confirmacao h2 {
+        font-size: 2.5rem;
+    }
+
+}
+
+
+/* Celulares */
+
+@media (max-width: 767px) {
+
+    html {
+        scroll-padding-top: 90px;
+    }
+
+    .navbar-brand {
+        font-size: 1.6rem;
+    }
+
+    .mascote-ney {
+        width: 55px;
+    }
+
+    .hero {
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .hero .foto-thiago {
+        width: 80%;
+        max-width: 350px;
+    }
+
+    .hero .gif-ney {
+        max-width: 400px;
+    }
+
+    .informacoes {
+        padding: 45px 0;
+    }
+
+    .informacoes h2 {
+        font-size: 2.5rem;
+    }
+
+    .confirmacao {
+        padding: 45px 0 60px;
+    }
+
+    .confirmacao h2 {
+        font-size: 2.4rem;
+    }
+
+    .titulo-confirmacao {
+        flex-direction: column;
+    }
+
+    .ney-convocacao {
+        width: 220px;
+        margin-left: 0;
+    }
+
+    #form-presenca {
+        padding: 20px;
+    }
+
+    #form-presenca .form-control,
+    #form-presenca .form-select {
+        font-size: 16px;
+    }
+
+    #area-arrogante h3 {
+        font-size: 1.8rem;
+    }
+
+    .rodape {
+        padding: 30px 15px 20px;
+    }
+
+}
+
+
+/* Celulares menores */
+
+@media (max-width: 375px) {
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .informacoes h2,
+    .confirmacao h2 {
+        font-size: 2rem;
+    }
+
+    #form-presenca {
+        padding: 15px;
+    }
+
+}
+
+
+/* Acessibilidade: redução de movimentos */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
